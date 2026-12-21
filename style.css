@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.orbitron {
+  font-family: "Orbitron", sans-serif;
+}
+
+.video-fundo {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.img-gif-body {
+    width: 800px;
+    height: auto;
+  position: relative;
+  z-index: 1;
+  display: flex;
+ 
+}
+
+.conteudo {
+  position: relative;
+  z-index: 1;
+  width: 375px;
+  height: 800px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  align-items: center;
+  font-size: 35px;
+  margin: 44px 24px 23px;
+}
+
+.conteudo input,
+.conteudo select,
+.conteudo button {
+  font-family: inherit;
+}
+
+.currecy-select {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 23px;
+}
+
+.currency-converted {
+    width: 327px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  font-size: 20px;
+  margin-top: 20px;
+  border: 1px solid green;
+  border-radius: 20px;
+}
+
+.currency-select-label, .currency-select-label-br,
+.input-button {
+  width: 327px;
+  height: 48px;
+  border-radius: 10px;
+  font-size: 18px;
+}
+    .currency-select-label-br{
+    appearance: none
+    }
+
+
+button {
+  width: 327px;
+  height: 40px;
+   text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 23px;
+  background: rgb(114, 241, 114);
+  cursor: pointer;
+  border-radius: 10px;
+
+}
+
+button:hover{
+    background-color: rgb(33, 245, 33);
+}
+
+.img-convert,
+.img-converted {
+  width: 100px;
+}
+
+    .img-convert{
+        margin-top: 10px;
+    }
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 300px;
+}
+
+.gif-main {
+    
+    display: flex;
+    flex-direction: inline;
+    gap: 400px;
+}
+
+.arrow {
+    height: 49,89px;
+    width: 35px;
+}
