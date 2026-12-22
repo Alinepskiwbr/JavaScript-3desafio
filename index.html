@@ -12,7 +12,9 @@
     <link rel="stylesheet" href="style.css" />
     <title>Primeiro Desafio JS</title>
   </head>
+
   <body>
+
     <video
       class="video-fundo"
       autoplay
@@ -21,50 +23,74 @@
       playsinline
       src="./assets/106666-673786306_medium.mp4"
     ></video>
+
     <img
       class="img-gif-body"
       src="./assets/printing-money-print-money.gif"
       alt="img-gif"
     />
     <section>
-<div></div>
     
         <main class="conteudo orbitron">
+
       <label class="currecy-select">
         <p>Converter <b>de</b></p>
         <select class="currency-select-label-br">
           <option>Real brasileiro</option>
         </select>
       </label>
+
       <label class="currecy-select">
         <p>Converter <b>para</b></p>
-        <select class="currency-select-label">
+        <select class="currency-select-label-currency">
           <option value="dolar">Dólar Americano</option>
           <option value="euro">Euro</option>
-          <option value="libras">Libras</option>
+          <option value="libra">Libras</option>
           <option value="bitcoin">Bitcoin</option>
         </select>
       </label>
+
       <label class="currecy-select">
         <p>Valor</p>
         <input class="input-button value" placeholder="100.00"/>
       </label>
+
       <button class="convert-button">Converter</button>
+
       <section class="currency-converted">
         <div class="currency-money-convert">
           <img class="img-convert" src="./assets/real.png" alt="convert-money" />
-          <p class="currancy">Real</p>
-          <p class="convert-currancy">R$ 10.000.00</p>
+          <p class="currency">Real</p>
+          <p class="currency-value-to-convert">R$ 10.000.00</p>
         </div>
         <img class="arrow" src="./assets/arrow.png" alt="seta" />
         <div class="currency-money-converted">
           <img class="img-converted" src="./assets/dolar.png" alt="convert-money" />
-          <p >Dólar Americano</p>
-          <p class="resultado-conversao">R$ 2000.00</p>
+          <p class="name-converted-currency-dolar">Dólar Americano</p>
+          <p class="currency-value-converted">R$ 2000.00</p>
+      <!-- </div>
+           <div class="currency-money-converted">
+          <img class="img-converted" src="./assets/euro.png" alt="convert-money" />
+          <p class="name-converted-currency-euro">Euro</p>
+          <p class="currency-value-converted">R$ 2000.00</p>
         </div>
+           <div class="currency-money-converted">
+          <img class="img-converted" src="./assets/libra 1 (1).png" alt="convert-money" />
+          <p class="name-converted-currency-libra">libra</p>
+          <p class="currency-value-converted">R$ 2000.00</p>
+        </div>
+           <div class="currency-money-converted">
+          <img class="img-converted" src="./assets/bitcoin 1 (1).png" alt="convert-money" />
+          <p class="name-converted-currency-bitcoin">Bitcoin</p>
+          <p class="currency-value-converted">R$ 2000.00</p>
+        </div>--> 
       </section>
+      
     </main>
     </section>
+
   </body>
+
   <script src="./script.js"></script>
+
 </html>
