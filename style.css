@@ -29,14 +29,14 @@
 .conteudo {
   position: relative;
   z-index: 1;
-  width: 375px;
-  height: 800px;
+  width: 350px;
+  height: auto;
   background-color: #ffffff;
   display: flex;
   flex-direction: column;
   border-radius: 20px;
   align-items: center;
-  font-size: 35px;
+  font-size: 12px;
   margin: 44px 24px 23px;
 }
 
@@ -50,10 +50,10 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  font-size: 24px;
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
-  margin-top: 23px;
+  margin-top: 16px;
 }
 
 .currency-converted {
@@ -62,9 +62,9 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 15px;
-  font-size: 20px;
-  margin-top: 20px;
+  gap: 10px;
+  font-size: 14px;
+  margin-top: 16px;
   border: 1px solid green;
   border-radius: 20px;
 }
@@ -85,9 +85,9 @@ button {
   width: 327px;
   height: 40px;
    text-align: center;
-  font-size: 18px;
+  font-size: 14px;
   font-weight: 700;
-  margin-top: 23px;
+  margin-top: 18px;
   background: rgb(114, 241, 114);
   cursor: pointer;
   border-radius: 10px;
@@ -100,7 +100,7 @@ button:hover{
 
 .img-convert,
 .img-converted {
-  width: 100px;
+  width: 70px;
 }
 
     .img-convert{
@@ -122,6 +122,6 @@ body {
 }
 
 .arrow {
-    height: 49,89px;
+    height: 45px;
     width: 35px;
 }
